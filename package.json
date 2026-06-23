@@ -1,0 +1,13 @@
+{
+  "name": "clarify-first-evals",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Evaluation pack for the Clarify First skill.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "benchmark": "node benchmarks/run-benchmark.mjs --results /path/to/results.json"
+  }
+}
