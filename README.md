@@ -1,8 +1,8 @@
-# Clarify First Evals
+# RepBench
 
-Evaluation pack for the [Clarify First](https://github.com/Jun0zo/clarify-first) skill.
+RepBench is an evaluation pack for representation selection in human-centric AI systems.
 
-This repo is intentionally separate from the skill package.
+This repo is intentionally separate from the [Clarify First](https://github.com/Jun0zo/clarify-first) skill package.
 
 ## What it measures
 
@@ -29,7 +29,7 @@ node benchmarks/run-benchmark.mjs --results /path/to/results.json
 ## Relation to the skill repo
 
 - Skill package: [clarify-first](https://github.com/Jun0zo/clarify-first)
-- This repo: evaluation, regression checks, and benchmark development
+- This repo: evaluation, regression checks, and benchmark development for RepBench
 
 ## Notes
 

@@ -1,12 +1,12 @@
-# Clarify First Benchmarks
+# RepBench
 
-This pack is for testing **format selection and comprehension**, not image beauty.
+This pack is for testing **representation selection and comprehension**, not image beauty.
 
 ## Existing Benchmarks
 
 | Benchmark | What it measures | Why it helps here | Main limitation |
 | --- | --- | --- | --- |
-| [IFEval](https://arxiv.org/abs/2311.07911) | Verifiable instruction following | Good for format constraints and exact output rules | Not tailored to `clarify-first` style choices |
+| [IFEval](https://arxiv.org/abs/2311.07911) | Verifiable instruction following | Good for format constraints and exact output rules | Not tailored to `RepBench`'s exact task shape |
 | [M-IFEval](https://arxiv.org/abs/2502.04688) | Multilingual instruction following | Useful as a multilingual companion benchmark | Supports French, Japanese, and Spanish, not Korean |
 | [FollowBench](https://arxiv.org/abs/2310.20410) | Layered constraints across style, format, and examples | Matches "choose the right shape" workflows | Not specific to summaries / visual briefs |
 | [ComplexBench](https://arxiv.org/html/2407.03978v1) | Multi-constraint following | Good for markdown / structure / length constraints | Still not a direct clarity benchmark |

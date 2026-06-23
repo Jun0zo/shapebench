@@ -1,9 +1,9 @@
 {
-  "name": "clarify-first-evals",
+  "name": "repbench",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Evaluation pack for the Clarify First skill.",
+  "description": "RepBench evaluation pack for representation selection in human-centric AI systems.",
   "engines": {
     "node": ">=18"
   },

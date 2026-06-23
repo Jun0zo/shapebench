@@ -241,7 +241,7 @@ async function main() {
     ? Math.round(rows.reduce((sum, row) => sum + row.score, 0) / rows.length)
     : 0;
 
-  console.log(`Clarify First benchmark: ${passed}/${total} passed, average score ${averageScore}/100`);
+  console.log(`RepBench: ${passed}/${total} passed, average score ${averageScore}/100`);
   console.log('| id | mode | score | pass | format | constraints | brevity | language |');
   console.log('| --- | --- | ---: | :---: | --- | --- | --- | --- |');
   for (const row of rows) {
